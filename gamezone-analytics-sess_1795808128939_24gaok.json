@@ -1,0 +1,1807 @@
+[
+  {
+    "sessao": "sess_1795808016635_o6xj2v",
+    "tipo": "page_view",
+    "timestamp": 1795808016637,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "titulo": "Loja Gamer | GameZone — Consoles, Jogos e Produtos Gamers"
+    }
+  },
+  {
+    "sessao": "sess_1795808016635_o6xj2v",
+    "tipo": "time_on_section",
+    "timestamp": 1795808016766,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808016635_o6xj2v",
+    "tipo": "click",
+    "timestamp": 1795808067060,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 300,
+    "dados": {
+      "x": 828,
+      "y": 143,
+      "scrollY": 300,
+      "seletor": "section#servicos.servicos"
+    }
+  },
+  {
+    "sessao": "sess_1795808016635_o6xj2v",
+    "tipo": "exit",
+    "timestamp": 1795808127684,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 300,
+    "dados": {
+      "duracao_total_s": 111,
+      "scroll_max": 11,
+      "tempo_por_secao": {
+        "hero": 0,
+        "servicos": 111
+      },
+      "form_iniciado": false,
+      "form_enviado": false
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "page_view",
+    "timestamp": 1795808128940,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "titulo": "Loja Gamer | GameZone — Consoles, Jogos e Produtos Gamers"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808129051,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808131077,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 635,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 2
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "scroll",
+    "timestamp": 1795808131092,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 672,
+    "dados": {
+      "profundidade": 25
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "scroll",
+    "timestamp": 1795808131775,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1340,
+    "dados": {
+      "profundidade": 50
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808131826,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1456,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808152741,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1896,
+    "dados": {
+      "secao": "contato",
+      "duracao_s": 11
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808153564,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1000,
+    "dados": {
+      "track": "nav-servicos",
+      "texto": "Produtos",
+      "x": 894,
+      "y": 33
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808153564,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1000,
+    "dados": {
+      "x": 894,
+      "y": 33,
+      "scrollY": 1000,
+      "seletor": "a"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808153685,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#servicos",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 769,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 1
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808154260,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#servicos",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 400,
+    "dados": {
+      "track": "nav-conteudo",
+      "texto": "Dicas",
+      "x": 952,
+      "y": 33
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808154260,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#servicos",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 400,
+    "dados": {
+      "x": 952,
+      "y": 33,
+      "scrollY": 400,
+      "seletor": "a"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808154352,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#conteudo",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 635,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 1
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808155060,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#conteudo",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 847,
+    "dados": {
+      "track": "nav-contato",
+      "texto": "Contato",
+      "x": 1026,
+      "y": 31
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808155060,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#conteudo",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 847,
+    "dados": {
+      "x": 1026,
+      "y": 31,
+      "scrollY": 847,
+      "seletor": "a"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808155219,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1495,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 1
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808156068,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2014,
+    "dados": {
+      "track": "cta-header",
+      "texto": "Pedir cotação",
+      "x": 1176,
+      "y": 47
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808156068,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2014,
+    "dados": {
+      "x": 1176,
+      "y": 47,
+      "scrollY": 2014,
+      "seletor": "a.btn-cta-header"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808156719,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1852,
+    "dados": {
+      "secao": "contato",
+      "duracao_s": 1
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808157124,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 760,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808157425,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 181,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808157508,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 385,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808157942,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1431,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808158876,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1614,
+    "dados": {
+      "track": "cta-artigo",
+      "texto": "Pedir cotação agora →",
+      "x": 744,
+      "y": 181
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808158876,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1614,
+    "dados": {
+      "x": 744,
+      "y": 181,
+      "scrollY": 1614,
+      "seletor": "a.btn-primario"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808159389,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1820,
+    "dados": {
+      "secao": "contato",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808159725,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 762,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808160025,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 194,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808161132,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "track": "cta-hero-secundario",
+      "texto": "Ver dicas grátis",
+      "x": 410,
+      "y": 301
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808161132,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "x": 410,
+      "y": 301,
+      "scrollY": 0,
+      "seletor": "a.btn-secundario"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808161235,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#conteudo",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 312,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 1
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808161804,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#conteudo",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 796,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808162408,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#conteudo",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 218,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 1
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808163156,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#conteudo",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 147,
+    "dados": {
+      "track": "cta-hero-primario",
+      "texto": "Pedir cotação agora →",
+      "x": 282,
+      "y": 153
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808163156,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#conteudo",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 147,
+    "dados": {
+      "x": 282,
+      "y": 153,
+      "scrollY": 147,
+      "seletor": "a.btn-primario"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808163268,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 273,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 1
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808163435,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1488,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808164224,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1889,
+    "dados": {
+      "secao": "contato",
+      "duracao_s": 1
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808165074,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 710,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 1
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808166372,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 514,
+    "dados": {
+      "x": 722,
+      "y": 511,
+      "scrollY": 514,
+      "seletor": "article.artigo"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808166642,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 223,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 2
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808167612,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 214,
+    "dados": {
+      "x": 526,
+      "y": 385,
+      "scrollY": 214,
+      "seletor": "article.servico-card"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808168060,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 214,
+    "dados": {
+      "x": 286,
+      "y": 433,
+      "scrollY": 214,
+      "seletor": "article.servico-card"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808168588,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 214,
+    "dados": {
+      "x": 910,
+      "y": 479,
+      "scrollY": 214,
+      "seletor": "p"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808168884,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 214,
+    "dados": {
+      "x": 1044,
+      "y": 425,
+      "scrollY": 214,
+      "seletor": "article.servico-card"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808171801,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 253,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 5
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "time_on_section",
+    "timestamp": 1795808172190,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1470,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808174196,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 534,
+      "y": 153,
+      "scrollY": 2214,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808175939,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 586,
+      "y": 145,
+      "scrollY": 2214,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808179596,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 1012,
+      "y": 113,
+      "scrollY": 2214,
+      "seletor": "div.section-inner"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808204004,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 576,
+      "y": 313,
+      "scrollY": 2314,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808206123,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 752,
+      "y": 139,
+      "scrollY": 2314,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808206723,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 1146,
+      "y": 209,
+      "scrollY": 2314,
+      "seletor": "div.section-inner"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808243771,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2014,
+    "dados": {
+      "x": 498,
+      "y": 339,
+      "scrollY": 2014,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "form_start",
+    "timestamp": 1795808243904,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2014,
+    "dados": {}
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808250235,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2014,
+    "dados": {
+      "x": 506,
+      "y": 437,
+      "scrollY": 2014,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808255899,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2014,
+    "dados": {
+      "x": 510,
+      "y": 539,
+      "scrollY": 2014,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808257227,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 524,
+      "y": 419,
+      "scrollY": 2214,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808259676,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 424,
+      "y": 389,
+      "scrollY": 2214,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808260716,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 554,
+      "y": 409,
+      "scrollY": 2314,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "persona_declared",
+    "timestamp": 1795808263029,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "persona": "estudante"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808263030,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 424,
+      "y": 382,
+      "scrollY": 2314,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808263635,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 536,
+      "y": 509,
+      "scrollY": 2314,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808275147,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "track": "form-submit",
+      "texto": "Pedir cotação agora →",
+      "x": 800,
+      "y": 517
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808275148,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "x": 800,
+      "y": 517,
+      "scrollY": 2414,
+      "seletor": "button.btn-primario"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "form_submit",
+    "timestamp": 1795808275150,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "nome_mascarado": "Lucas ***",
+      "email_mascarado": "lu***@example.com",
+      "telefone_mascarado": "(31) 9****-0001",
+      "servico": "Consoles",
+      "tamanho_mensagem": 25,
+      "persona_hint": "estudante",
+      "tem_mensagem": true
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808284427,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2014,
+    "dados": {
+      "x": 566,
+      "y": 333,
+      "scrollY": 2014,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808290812,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2014,
+    "dados": {
+      "x": 656,
+      "y": 437,
+      "scrollY": 2014,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808295627,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 506,
+      "y": 303,
+      "scrollY": 2214,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808296965,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 538,
+      "y": 319,
+      "scrollY": 2314,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808300636,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 424,
+      "y": 289,
+      "scrollY": 2314,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808307147,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 612,
+      "y": 419,
+      "scrollY": 2314,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "persona_declared",
+    "timestamp": 1795808311940,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "persona": "estudante"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808311941,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 424,
+      "y": 382,
+      "scrollY": 2314,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808312579,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 614,
+      "y": 485,
+      "scrollY": 2314,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808333771,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2514,
+    "dados": {
+      "track": "form-submit",
+      "texto": "Pedir cotação agora →",
+      "x": 752,
+      "y": 429
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808333772,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2514,
+    "dados": {
+      "x": 752,
+      "y": 429,
+      "scrollY": 2514,
+      "seletor": "button.btn-primario"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "form_submit",
+    "timestamp": 1795808333772,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2514,
+    "dados": {
+      "nome_mascarado": "Mariana ***",
+      "email_mascarado": "ma***@example.com",
+      "telefone_mascarado": "(31) 9****-0002",
+      "servico": "Jogos",
+      "tamanho_mensagem": 48,
+      "persona_hint": "estudante",
+      "tem_mensagem": true
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808339691,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 642,
+      "y": 121,
+      "scrollY": 2214,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808343779,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 588,
+      "y": 223,
+      "scrollY": 2214,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808347539,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 586,
+      "y": 315,
+      "scrollY": 2214,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808348267,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 600,
+      "y": 415,
+      "scrollY": 2214,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808356020,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 424,
+      "y": 389,
+      "scrollY": 2214,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808357148,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 598,
+      "y": 485,
+      "scrollY": 2214,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "persona_declared",
+    "timestamp": 1795808358940,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "persona": "empresa"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808358941,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2214,
+    "dados": {
+      "x": 424,
+      "y": 482,
+      "scrollY": 2214,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808360459,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "x": 602,
+      "y": 397,
+      "scrollY": 2414,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808361363,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "x": 618,
+      "y": 285,
+      "scrollY": 2414,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808369500,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "x": 424,
+      "y": 282,
+      "scrollY": 2414,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808370179,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "x": 558,
+      "y": 405,
+      "scrollY": 2414,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808381083,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "track": "form-submit",
+      "texto": "Pedir cotação agora →",
+      "x": 735,
+      "y": 515
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808381084,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "x": 735,
+      "y": 515,
+      "scrollY": 2414,
+      "seletor": "button.btn-primario"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "form_submit",
+    "timestamp": 1795808381085,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "nome_mascarado": "Gabriel ***",
+      "email_mascarado": "ga***@example.com",
+      "telefone_mascarado": "(31) 9****-0003",
+      "servico": "Periféricos",
+      "tamanho_mensagem": 19,
+      "persona_hint": "(não informado)",
+      "tem_mensagem": true
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808386083,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 605,
+      "y": 133,
+      "scrollY": 2314,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808389011,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2114,
+    "dados": {
+      "x": 669,
+      "y": 237,
+      "scrollY": 2114,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808392475,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2114,
+    "dados": {
+      "x": 531,
+      "y": 327,
+      "scrollY": 2114,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808397355,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 573,
+      "y": 209,
+      "scrollY": 2314,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808398195,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 673,
+      "y": 303,
+      "scrollY": 2314,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808400204,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 424,
+      "y": 289,
+      "scrollY": 2314,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808401155,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 555,
+      "y": 415,
+      "scrollY": 2314,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "persona_declared",
+    "timestamp": 1795808402788,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "persona": "empresa"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808402788,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 424,
+      "y": 382,
+      "scrollY": 2314,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808403331,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2314,
+    "dados": {
+      "x": 557,
+      "y": 501,
+      "scrollY": 2314,
+      "seletor": "textarea#mensagem"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "cta_click",
+    "timestamp": 1795808419819,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "track": "form-submit",
+      "texto": "Pedir cotação agora →",
+      "x": 824,
+      "y": 501
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "click",
+    "timestamp": 1795808419819,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "x": 824,
+      "y": 501,
+      "scrollY": 2414,
+      "seletor": "button.btn-primario"
+    }
+  },
+  {
+    "sessao": "sess_1795808128939_24gaok",
+    "tipo": "form_submit",
+    "timestamp": 1795808419820,
+    "url": "https://gustavovasco2009.github.io/projeto-sfp/#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2414,
+    "dados": {
+      "nome_mascarado": "Beatriz ***",
+      "email_mascarado": "be***@example.com",
+      "telefone_mascarado": "(31) 9****-0004",
+      "servico": "Setup gamer",
+      "tamanho_mensagem": 63,
+      "persona_hint": "empresa",
+      "tem_mensagem": true
+    }
+  }
+]
